@@ -1,163 +1,67 @@
-<div align="center">
-
-# Hi there, I'm Samarth Kore 👋
-
-### 🚀 Computer Science Student | Data Science Enthusiast
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub!;Computer+Engineering+Student;Passionate+about+AI+%26+Data+Science;Building+Real-World+Projects;Always+Learning+Something+New;Open+to+Learning+and+Collaboration" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Diploma Computer Engineering Student
-- 🤖 Passionate about Artificial Intelligence & Machine Learning
-- 📊 Learning Data Science & Analytics
-- 💡 Building real-world AI & Data Science projects
-- 🌱 Currently learning **Machine Learning, FastAPI, LangChain & RAG**
-- 🎯 Goal: Become an AI Engineer
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,sql" />
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samarthkcse-dev"><img src="https://www.gitskins.com/api/section/hero?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev hero visual" /></a>
 </p>
 
-### Data Science
+<p align="center"><b>Samarth Kore</b> · Frontend or full-stack engineer<br/><sub>Computer Engineering Student passionate about AI, Machine Learning, Data Science, and Backend Development.</sub></p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<p align="center"><a href="https://github.com/samarthkcse-dev">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev projects visual" />
 </p>
 
-### Backend & AI
+- [Anvix_deepfake_intelligence_system](https://github.com/samarthkcse-dev/Anvix_deepfake_intelligence_system) · ★ 0 — ANVIX - AI-powered Digital Forensics and Deepfake Detection Platform.
+- [medical_inventory_system](https://github.com/samarthkcse-dev/medical_inventory_system) · ★ 0 — Medical Inventory Management System – Medical Inventory Management System is a software application 
+- [ott_customer_churn_prediction](https://github.com/samarthkcse-dev/ott_customer_churn_prediction) · ★ 0 — Industry-style customer churn dataset prepared for end-to-end machine learning projects, including d
+- [rag_project](https://github.com/samarthkcse-dev/rag_project) · ★ 0
+- [samarthkcse-dev](https://github.com/samarthkcse-dev/samarthkcse-dev) · ★ 0 — My GitHub Profile README
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi" />
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev stack visual" />
 </p>
 
-### Database
+</details>
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase"/>
-<img src="https://img.shields.io/badge/Pinecone-0052CC?style=for-the-badge"/>
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>5</b> public repositories, <b>0</b> stars, <b>42</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev stats visual" />
 </p>
 
-### Tools
+</details>
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=samarthkcse-dev&theme=neon" alt="samarthkcse-dev contribution activity" />
 </p>
 
----
+</details>
 
-# 📚 Currently Learning
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- SQL
-- Power BI
-- FastAPI
-- LangChain
-- RAG Applications
-- Git & GitHub
-
----
-
-# 🚀 Featured Projects
-
-### 🤖 AI Study Assistant (RAG)
-
-A Retrieval-Augmented Generation application using:
-
-- FastAPI
-- LangChain
-- Supabase
-- Pinecone
-- OpenAI API
-
----
-
-### 📊 E-Commerce Order Analysis
-
-Python + SQL + Power BI
-
-- Data Cleaning
-- Sales Dashboard
-- Customer Insights
-- Business Analytics
-
----
-
-### 📈 Data Analysis Projects
-
-Using
-
-- Pandas
-- NumPy
-- Matplotlib
-- SQL
-
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=samarthkcse-dev&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=samarthkcse-dev&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=samarthkcse-dev&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-# 🏆 GitHub Trophy
-
-![](https://github-profile-trophy.vercel.app/?username=samarthkcse-dev&theme=algolia&no-frame=true&row=1&column=6)
-
----
-
-# 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=samarthkcse-dev&theme=tokyo-night)
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/samarthkcse-dev">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/your-linkedin">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:samarthk.cse@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev social visual" />
 </p>
 
----
+</details>
 
-<div align="center">
-
-### ⭐ "Learning by Building. Building for Impact."
-
-<img src="https://komarev.com/ghpvc/?username=samarthkcse-dev&label=Profile+Views&color=0e75b6&style=flat"/>
-
-</div>
+<p align="center"><sub>Samarth Kore · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samarthkcse-dev">GitSkins</a></sub></p>
