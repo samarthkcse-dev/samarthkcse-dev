@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=samarthkcse-dev"><img src="https://www.gitskins.com/api/section/hero?username=samarthkcse-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299392554%3Fu%3Dc2d88b0bb4cd5cf55845208e66c6b46a78e40079%26v%3D4" alt="samarthkcse-dev hero visual" /></a>
 </p>
 
-<p align="center"><b>Samarth Kore</b> · Frontend or full-stack engineer<br/><sub>Computer Engineering Student passionate about AI, Machine Learning, Data Science, and Backend Development.</sub></p>
+<p align="center"><b>Samarth Kore</b> ·AI/ML Enthuiest<br/><sub>Computer Engineering Student passionate about AI, Machine Learning, Data Science, and Backend Development.</sub></p>
 
 <p align="center"><a href="https://github.com/samarthkcse-dev">GitHub</a></p>
 
